@@ -1911,4 +1911,13 @@ export const SPEND_LOG = [
     area: "Outdoor",
     receipt: "Pool shed screen",
   },
+  {
+    date: "2 Dec 2026",
+    description: "CSR Aquachek plasterboard 2400x1200x10mm $41.78; DIY multi-purpose compound less mess 2.25kg $23.70; Hyde 4in joint knife $18.51 (GST $7.63)",
+    supplier: "Bunnings",
+    amount: 83.99,
+    phase: "laundry",
+    area: "Laundry",
+    receipt: "Laundry wall (Aquachek patch)",
+  },
 ];

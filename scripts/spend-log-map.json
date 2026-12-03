@@ -18,7 +18,8 @@
     "P9 Pool coping (Project Dream Pools)": "Pool coping. The three small unsure lines go to general.",
     "P10 Concrete prep / Zac Knight labour": "Only the main concrete bill and the pump are split 70/30. Other slab-zone lines stay on decking.",
     "P11 Kitchen + laundry (IKEA)": "Order 234146073 is split. Later IKEA lines stay on the kitchen.",
-    "Ops (excluded)": "Not Vic Point reno spend. Omitted."
+    "Ops (excluded)": "Not Vic Point reno spend. Omitted.",
+    "P12 Roof restoration (Perfect Glaze)": "Front Yard / Street Presence (roof and gutters). Section comes from Used_For."
   },
   "zoneToSection": {
     "Split 70/30 pool/side": "Only the 6 Oct 2026 $8,500 concrete bill and the 3 Oct 2026 $1,350 pump are split 70% decking and 30% side-access. Every other row with this zone is 100% decking.",
@@ -67,6 +68,7 @@
     "Pool bench (drain fittings)": "decking",
     "Pool bench (slat return)": "decking",
     "Front letterbox (new)": "exterior",
+    "Roof restoration": "exterior",
     "Laundry (dryer wall brackets)": "laundry",
     "Laundry wall (Aquachek patch)": "laundry",
     "Maintenance, not reno (wardrobe repair)": "general",

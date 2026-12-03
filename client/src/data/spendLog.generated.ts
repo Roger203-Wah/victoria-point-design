@@ -1920,4 +1920,13 @@ export const SPEND_LOG = [
     area: "Laundry",
     receipt: "Laundry wall (Aquachek patch)",
   },
+  {
+    date: "4 Dec 2026",
+    description: "INV-3241 $800 deposit: roof restoration Option 3 ($6,300) plus gutter restoration ($1,800), $8,100 inc GST total. Balance $7,300 due on completion (start 25 Jan 2027), not spend yet.",
+    supplier: "Perfect Glaze Southside",
+    amount: 800,
+    phase: "exterior",
+    area: "Roof/Exterior",
+    receipt: "Roof restoration",
+  },
 ];

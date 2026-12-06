@@ -1947,4 +1947,13 @@ export const SPEND_LOG = [
     area: "Laundry",
     receipt: "Laundry install (labour)",
   },
+  {
+    date: "6 Dec 2026",
+    description: "Inv #2588 laundry water rough-in to suit new laundry design: labour $330 + fittings $172.22 (Auspex elbows/tees/adaptors, B-Press end caps, 2x FitQuik washing machine stops, hose bib), Form 4 $45 discounted off; $502.22 + $50.23 GST",
+    supplier: "Plumber",
+    amount: 552.45,
+    phase: "laundry",
+    area: "Laundry",
+    receipt: "Laundry plumbing (rough-in)",
+  },
 ];

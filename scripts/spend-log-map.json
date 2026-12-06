@@ -77,7 +77,8 @@
     "Site clean-up / waste disposal": "general",
     "Slab/concrete (fence-side step pad)": "decking",
     "Sunshade/shade sail hardware": "pool-fence",
-    "Entrance crazy pave (front entry)": "entrance"
+    "Entrance crazy pave (front entry)": "entrance",
+    "Laundry install (labour)": "laundry"
   },
   "landscapingBefore2025Section": "pool-fence",
   "slabSplit": {

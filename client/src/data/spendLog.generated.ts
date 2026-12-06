@@ -1929,4 +1929,22 @@ export const SPEND_LOG = [
     area: "Roof/Exterior",
     receipt: "Roof restoration",
   },
+  {
+    date: "5 Dec 2026",
+    description: "To Zac Knight 5 Dec 2026 \"Zac laundry\" ($600.00 transfer, split 1/2): pool area slats labour, work done last weekend (about 28-29 Nov 2026)",
+    supplier: "Zac Knight",
+    amount: 300,
+    phase: "decking",
+    area: "Outdoor",
+    receipt: "Pool shed slats (labour, part)",
+  },
+  {
+    date: "5 Dec 2026",
+    description: "To Zac Knight 5 Dec 2026 \"Zac laundry\" ($600.00 transfer, split 2/2): laundry install labour (IKEA cabinets), this weekend 5 Dec 2026",
+    supplier: "Zac Knight",
+    amount: 300,
+    phase: "laundry",
+    area: "Laundry",
+    receipt: "Laundry install (labour)",
+  },
 ];

@@ -78,7 +78,8 @@
     "Slab/concrete (fence-side step pad)": "decking",
     "Sunshade/shade sail hardware": "pool-fence",
     "Entrance crazy pave (front entry)": "entrance",
-    "Laundry install (labour)": "laundry"
+    "Laundry install (labour)": "laundry",
+    "Laundry plumbing (rough-in)": "laundry"
   },
   "landscapingBefore2025Section": "pool-fence",
   "slabSplit": {

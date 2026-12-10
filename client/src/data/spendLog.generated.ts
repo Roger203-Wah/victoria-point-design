@@ -1956,4 +1956,22 @@ export const SPEND_LOG = [
     area: "Laundry",
     receipt: "Laundry plumbing (rough-in)",
   },
+  {
+    date: "10 Dec 2026",
+    description: "3 x EKBACKEN 186 + 1 x EKBACKEN 246x90 island; order 235822833",
+    supplier: "IKEA",
+    amount: 746,
+    phase: "kitchen",
+    area: "Kitchen",
+    receipt: "Kitchen/laundry",
+  },
+  {
+    date: "10 Dec 2026",
+    description: "EKBACKEN 246x63.5 laundry benchtop; order 235822833",
+    supplier: "IKEA",
+    amount: 179,
+    phase: "kitchen",
+    area: "Laundry",
+    receipt: "Kitchen/laundry",
+  },
 ];

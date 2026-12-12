@@ -1974,4 +1974,13 @@ export const SPEND_LOG = [
     area: "Laundry",
     receipt: "Kitchen/laundry",
   },
+  {
+    date: "12 Dec 2026",
+    description: "Pool area crazy pave tiling tools (9 items): 2L measuring jug $10.44; 2x 20L green Bunnings buckets $18.04; DTA glue & paint mixer paddle $18.20; QEP handyman sponge $4.47; QEP microfibre polish sponge $9.60; QEP 10mm square notch adhesive trowel $24.60; 3M P2 builders respirators 3-pack $11.00; Craftright soft cushion knee pads $15.20 (GST $10.14)",
+    supplier: "Bunnings",
+    amount: 111.55,
+    phase: "coping",
+    area: "Outdoor",
+    receipt: "Pool coping/tiles",
+  },
 ];
